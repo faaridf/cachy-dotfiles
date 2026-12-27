@@ -1,0 +1,31 @@
+// ────────────── Output Configuration ──────────────
+// You can run `niri msg outputs` to get the correct name for your displays.
+// You will have to remove "/-" and edit it before it takes effect.
+// https://github.com/YaLTeR/niri/wiki/Configuration:-Outputs
+
+
+// output "Iiyama North America PLE2483H 1127841707117" {
+//   mode "1920x1080@60.000"
+//   scale 1.0
+// }
+//
+// // Laptop display — 125% scaling
+// output "eDP-1" {
+//     mode "1920x1080@59.999"
+//     scale 1.25
+// }
+
+// Laptop — left, 125% scaling
+output "eDP-1" {
+    mode "1920x1080@59.999"
+    scale 1.25
+    position x=0 y=216
+}
+
+// Iiyama monitor — right, 100% scaling
+output "Iiyama North America PLE2483H 1127841707117" {
+    mode "1920x1080@60.000"
+    scale 1.0
+    position x=1536 y=0
+    focus-at-startup
+}

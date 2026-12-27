@@ -1,0 +1,13 @@
+id = "local/locked-screen-off"
+name = "Locked Screen Off"
+version = "1.1.0"
+plugin_api = 48
+author = "local"
+license = "MIT"
+description = "Turn screens off while locked even when caffeine inhibits idle; preserve caffeine and suspend policy."
+tags = ["service", "utility"]
+dependencies = ["noctalia", "flock"]
+
+[[service]]
+id = "service"
+entry = "service.luau"

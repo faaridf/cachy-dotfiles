@@ -1,0 +1,14 @@
+
+[shell]
+polkit_agent = true
+
+[widget.clock]
+format = "{:%-I:%M %^p}"
+
+# Media moved from the right section to the left so long titles don't run into the centered clock.
+[bar.default]
+start = ["launcher", "wallpaper", "workspaces", "media"]
+end = ["tray", "notifications", "clipboard", "network", "bluetooth", "volume", "brightness", "battery", "caffeine", "session"]
+
+[lockscreen]
+monitors = ["HDMI-A-1"]

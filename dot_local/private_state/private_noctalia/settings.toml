@@ -1,0 +1,245 @@
+config_version = 20
+
+[bar.default]
+margin_ends = 80
+
+[battery]
+warning_threshold = 20
+
+[bluetooth]
+connection_notifications = true
+
+[brightness]
+enable_ddcutil = true
+minimum_brightness = 0.04999999888241291
+sync_all_monitors = true
+
+[control_center.calendar]
+show_events_card = false
+
+[desktop_widgets]
+schema_version = 2
+widget_order = []
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget]
+
+[idle]
+behavior_order = [ "screen-off", "lock", "lock-and-suspend" ]
+
+    [idle.behavior.lock]
+    action = "lock"
+    enabled = true
+    timeout = 125.0
+
+    [idle.behavior.lock-and-suspend]
+    action = "lock_and_suspend"
+    enabled = true
+    timeout = 300.0
+
+    [idle.behavior.screen-off]
+    action = "screen_off"
+    enabled = true
+    locked_timeout = 10.0
+    timeout = 120.0
+
+[location]
+auto_locate = true
+
+[lockscreen]
+blur_intensity = 0.0
+dnd = true
+fingerprint = false
+monitors = [ "HDMI-A-1" ]
+
+[lockscreen_widgets]
+enabled = true
+schema_version = 2
+widget_order = [
+    "lockscreen-login-box@eDP-1",
+    "lockscreen-widget-0000000000000001",
+    "lockscreen-widget-0000000000000002",
+    "lockscreen-widget-0000000000000003",
+    "lockscreen-login-box@HDMI-A-1"
+]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1"]
+    box_height = 150.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = true
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = false
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 150.0
+    box_width = 810.0
+    cx = 768.0
+    cy = 763.0
+    output = "eDP-1"
+    placement_height = 864.0
+    placement_width = 1536.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = true
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = false
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
+    box_height = 192.0
+    box_width = 640.0
+    cx = 960.0
+    cy = 236.0
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = -0.0
+    type = "clock"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000001.settings]
+        background = true
+        center_text = true
+        clock_style = "digital"
+        color = "#FFFFFF"
+        format = "{:%-I:%M %^p}"
+        timezone = ""
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000002]
+    box_height = 160.0
+    box_width = 272.0
+    cx = 1664.0
+    cy = 540.0
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "sysmon"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000002.settings]
+        stat = "cpu_usage"
+        stat2 = "ram_pct"
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000003]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 256.0
+    cy = 540.0
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "fancy_audio_visualizer"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000003.settings]
+        background = false
+        fade_when_idle = false
+        visualization_mode = "bars_rings"
+
+[plugin_settings."noctalia/notes"]
+notes_dir = "$XDG_DOCUMENTS_DIR/NNotes"
+
+[plugins]
+auto_update = "official"
+enabled = [ "noctalia/notes", "local/locked-screen-off" ]
+
+[shell]
+avatar_path = "/home/faarid/Downloads/345256312_188366777454940_5179774589381321261_n.jpg"
+clipboard_history_max_entries = 64
+corner_radius_scale = 0.7000000104308128
+niri_overview_close_on_launch_enabled = true
+niri_overview_type_to_launch_enabled = true
+show_location = false
+time_format = "{:%-I:%M %p}"
+
+    [shell.launcher.providers.session]
+    prefix = "s"
+
+    [shell.launcher.providers.windows]
+    prefix = "w"
+
+    [shell.panel]
+    floating_layer = "top"
+    list_item_background = true
+
+    [shell.screenshot]
+    remember_last_region = true
+    save_to_file = false
+
+[theme]
+builtin = "Rosé Pine"
+community_palette = "Catppuccin Mocha Blue"
+mode = "dark"
+wallpaper_scheme = "m3-content"
+
+    [theme.templates]
+    builtin_ids = [ "alacritty", "btop", "ghostty", "kitty", "niri" ]
+    community_ids = [ "lazyvim", "micro", "neovim", "fastfetch", "bat", "surgedm" ]
+
+[wallpaper.automation]
+pause_on_fullscreen = true
+
+[wallpaper.default]
+path = "/home/faarid/Pictures/bg/1724598954077539.jpg"
+
+[wallpaper.last]
+path = "/home/faarid/Pictures/bg/1724598954077539.jpg"
+
+[wallpaper.monitors.HDMI-A-1]
+path = "/home/faarid/Pictures/bg/1724598954077539.jpg"
+
+[wallpaper.monitors.eDP-1]
+path = "/home/faarid/Pictures/bg/1724598954077539.jpg"
+
+[[wallpaper.favorite]]
+path = "/home/faarid/Pictures/bg/1775378617021908.jpg"
+
+[[wallpaper.favorite]]
+path = "/home/faarid/Pictures/bg/1724598954077539.jpg"
+
+[[wallpaper.favorite]]
+path = "/home/faarid/Pictures/bg/Clannad.2007.s01e01.1080p.BluRay.Opus2.0.x265.v2-UDF 00:16:27 0027.png"
