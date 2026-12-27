@@ -6,4 +6,4 @@ vim.g.autoformat = false
 
 -- Disable arrow keys to build hjkl habits (mappings live in keymaps.lua).
 -- Set to false to turn the arrow keys back on.
-vim.g.disable_arrows = true
+vim.g.disable_arrows = false
